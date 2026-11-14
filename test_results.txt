@@ -1,0 +1,8 @@
+Attack                           vulnerable   secure      
+SQL injection login bypass       EXPLOITED    blocked     
+Notes without login              EXPLOITED    blocked     
+SSTI / XSS                       EXPLOITED    blocked     
+Path traversal                   EXPLOITED    blocked     
+Pickle deserialization           EXPLOITED    blocked     
+
+All attacks reproduced and all fixed.
